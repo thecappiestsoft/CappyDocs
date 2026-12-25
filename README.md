@@ -1,0 +1,33 @@
+# CappyDocs
+
+Dokumenty do szkoły: referat, sprawozdanie, karta pracy, pismo. Otwierasz `index.html` albo jeden plik `dist/CappyDocs.html` i pracujesz bez instalacji, konta i internetu. Część serii CappyOffice.
+
+**Stan: nieopublikowane.** Wersja robocza, zapisana tylko lokalnie.
+
+## Co potrafi
+
+- Style, 6 wyglądów całego dokumentu, listy, tabele ze scalaniem, obrazy z tekstem obok, wzory matematyczne, symbole.
+- Przypisy dolne, lista źródeł, odwołania `[1]` albo (autor, rok), bibliografia, spis treści, numerowane podpisy i nagłówki – wszystko numeruje się samo.
+- „Sprawdź pracę”: podwójne spacje, cudzysłowy, myślniki, pojedyncze litery na końcu wiersza, pomijane poziomy nagłówków, brak źródeł, opis obrazów, kontrast. Większość uwag ma przycisk poprawki.
+- Konspekt z przenoszeniem rozdziałów, cel liczby słów, podział na strony widoczny podczas pisania, podgląd, PDF i druk.
+- Odczyt i zapis DOCX (style, przypisy, źródła i równania zostają edytowalne), odczyt TXT, MD i HTML, wklejanie z Worda i Dokumentów Google, własny format `.cdocs`.
+- Czytanie na głos wyłącznie głosami zainstalowanymi w komputerze.
+- 4 wzory dokumentów, cztery układy ekranu, tryb jasny i ciemny, obsługa klawiaturą, polski i angielski, autozapis w przeglądarce.
+
+## Czego nie ma
+
+Śledzenia zmian, komentarzy, kolumn, plików ODT i starego DOC. Dokument ma jedne ustawienia strony. Po otwarciu DOCX aplikacja wypisuje, czego nie wczytała. Pisownię podkreśla przeglądarka.
+
+## Testy
+
+`python tools/test_przegladarka.py`, `python tools/test_uklady.py`, `python tools/test_docx.py` (potrzebne: Playwright i Edge, python-docx, pypdf, pypdfium2, lxml, LibreOffice). Plików DOCX **nie sprawdzono w prawdziwym programie Word** – tylko w LibreOffice i python-docx. Nie sprawdzono też czytnika ekranu ani czytania na głos ze słuchu.
+
+Uwaga: LibreOffice przy ciemnym motywie Windows eksportuje wzory z DOCX do PDF białą czcionką. Dotyczy to także plików z innych programów.
+
+Pliki wspólne z innymi aplikacjami (`uklady`, `rama`, `tekst`, `paczka`, `ikony`) zmienia się w folderze `CappyWspolne` i kopiuje skryptem.
+
+## In English
+
+Offline document editor for school: footnotes, sources and bibliography, table of contents, formulas, page preview and a checker that fixes common mistakes. Reads and writes DOCX. Not published yet; DOCX files were not tested in real Word.
+
+Licencja / licence: MIT. © 2026 [CappySoft.pl](https://cappysoft.pl)
