@@ -2,7 +2,7 @@
 
 Dokumenty do szkoły: referat, sprawozdanie, karta pracy, pismo. Otwierasz `index.html` albo jeden plik `dist/CappyDocs.html` i pracujesz bez instalacji, konta i internetu. Część serii CappyOffice.
 
-**Stan: nieopublikowane.** Wersja robocza, zapisana tylko lokalnie.
+**Aplikacja:** https://app.cappysoft.pl/CappyDocs/ · **Cały zbiór:** https://app.cappysoft.pl/CappyOffice/
 
 ## Co potrafi
 
@@ -28,6 +28,6 @@ Pliki wspólne z innymi aplikacjami (`uklady`, `rama`, `tekst`, `paczka`, `ikony
 
 ## In English
 
-Offline document editor for school: footnotes, sources and bibliography, table of contents, formulas, page preview and a checker that fixes common mistakes. Reads and writes DOCX. Not published yet; DOCX files were not tested in real Word.
+Offline document editor for school: footnotes, sources and bibliography, table of contents, formulas, page preview and a checker that fixes common mistakes. Reads and writes DOCX. DOCX files were not tested in real Word.
 
 Licencja / licence: MIT. © 2026 [CappySoft.pl](https://cappysoft.pl)
