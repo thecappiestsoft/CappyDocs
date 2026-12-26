@@ -1,5 +1,7 @@
 # CappyDocs
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyDocs na CappySoft.pl](https://cappysoft.pl/2026/12/26/cappydocs/)
+
 Dokumenty do szkoły: referat, sprawozdanie, karta pracy, pismo. Otwierasz `index.html` albo jeden plik `dist/CappyDocs.html` i pracujesz bez instalacji, konta i internetu. Część serii CappyOffice.
 
 **Aplikacja:** https://app.cappysoft.pl/CappyDocs/ · **Cały zbiór:** https://app.cappysoft.pl/CappyOffice/
