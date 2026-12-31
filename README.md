@@ -33,3 +33,9 @@ Pliki wspólne z innymi aplikacjami (`uklady`, `rama`, `tekst`, `paczka`, `ikony
 Offline document editor for school: footnotes, sources and bibliography, table of contents, formulas, page preview and a checker that fixes common mistakes. Reads and writes DOCX. DOCX files were not tested in real Word.
 
 Licencja / licence: MIT. © 2026 [CappySoft.pl](https://cappysoft.pl)
+
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/CappyDocs/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
